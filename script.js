@@ -20,7 +20,7 @@ function removeLoadingSpinner() {
 }
 
 
-//  Get Quote From API
+//  Get NO From API
 async function getQuote() {
     showLoadingSpinner();
     // const proxyUrl = 'https://gentle-peak-87928.herokuapp.com/';
